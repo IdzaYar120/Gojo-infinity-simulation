@@ -1,0 +1,4 @@
+__pycache__/
+*.png
+test_frame.py
+check_ax2.py
